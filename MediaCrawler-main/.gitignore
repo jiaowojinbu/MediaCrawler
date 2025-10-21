@@ -1,0 +1,104 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 虚拟环境
+venv/
+ENV/
+env/
+.venv
+venv/
+venv3/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.vscode-test
+.history
+
+# 操作系统
+.DS_Store
+Thumbs.db
+*.swp
+.windows-build-tools/
+
+# 项目特定
+# 浏览器数据（包含敏感信息和很多缓存）
+browser_data/
+browser_data/cdp_dy_user_data_dir/
+browser_data/cdp_xhs_user_data_dir/
+browser_data/dy_user_data_dir/
+
+# 爬取的数据
+data/
+
+# 本地日志
+*.log
+logs/
+*.cache
+.cache/
+
+# 依赖缓存
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# 临时文件
+*.tmp
+*.temp
+*.bak
+
+# 大型文件（可选）
+*.mp4
+*.avi
+*.mov
+*.zip
+*.rar
+
+# 配置中的敏感信息（如需要）
+# 取消下面注释以忽略config文件
+# config/xhs_config.py
+# config/dy_config.py
+# config/db_config.py
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# 编辑器
+*.code-workspace
+
+# Node
+node_modules/
+npm-debug.log
+
+# 其他
+*.sqlite
+*.db
+local.db
